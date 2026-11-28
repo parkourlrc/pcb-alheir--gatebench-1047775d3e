@@ -15,7 +15,8 @@
     "rclk": [
      "4"
     ]
-   }
+   },
+   "name": "Output chain (4\u00d774HC595)"
   },
   {
    "id": "in",
@@ -30,7 +31,8 @@
     "ser": [
      "48"
     ]
-   }
+   },
+   "name": "Input chain (4\u00d774HC165)"
   },
   {
    "kind": "leds",
@@ -122,7 +124,8 @@
      "in.d[30]",
      "in.d[31]"
     ]
-   }
+   },
+   "name": "Switches"
   },
   {
    "kind": "switches",
@@ -155,7 +158,8 @@
      "R",
      "C"
     ]
-   }
+   },
+   "name": "Buttons"
   },
   {
    "kind": "switches",
@@ -184,7 +188,8 @@
      "DIP0",
      "DIP1"
     ]
-   }
+   },
+   "name": "Clock DIP"
   }
  ]
 }
